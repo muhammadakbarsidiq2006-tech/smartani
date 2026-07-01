@@ -1,0 +1,258 @@
+/* STREAMING_CHUNK:Configuring CSS Variables and Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+--primary-green: #2E7D32;
+--light-green: #4CAF50;
+--accent-yellow: #FBC02D;
+--text-dark: #2d3436;
+--text-light: #636e72;
+--bg-light: #f8f9fa;
+--glass-bg: rgba(255, 255, 255, 0.85);
+--glass-border: rgba(255, 255, 255, 0.4);
+--shadow-soft: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+/* STREAMING_CHUNK:Resetting Default Styles */
+body {
+font-family: 'Poppins', sans-serif;
+background-color: var(--bg-light);
+color: var(--text-dark);
+overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+font-weight: 600;
+}
+
+a {
+text-decoration: none;
+transition: all 0.3s ease;
+}
+
+/* STREAMING_CHUNK:Styling Glassmorphism Components */
+.glass-card {
+background: var(--glass-bg);
+backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);
+border: 1px solid var(--glass-border);
+border-radius: 20px;
+box-shadow: var(--shadow-soft);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.15);
+}
+
+.glass-navbar {
+background: rgba(255, 255, 255, 0.9);
+backdrop-filter: blur(10px);
+-webkit-backdrop-filter: blur(10px);
+border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* STREAMING_CHUNK:Styling Buttons and Utilities */
+.btn-primary-custom {
+background-color: var(--primary-green);
+color: white;
+border-radius: 50px;
+padding: 10px 24px;
+border: none;
+font-weight: 500;
+box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+background-color: var(--light-green);
+color: white;
+transform: translateY(-2px);
+box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+.btn-accent {
+background-color: var(--accent-yellow);
+color: #333;
+border-radius: 50px;
+padding: 10px 24px;
+font-weight: 600;
+border: none;
+box-shadow: 0 4px 15px rgba(251, 192, 45, 0.3);
+}
+
+.btn-accent:hover {
+background-color: #F9A825;
+color: #111;
+transform: translateY(-2px);
+}
+
+.text-primary-green { color: var(--primary-green) !important; }
+.bg-primary-green { background-color: var(--primary-green) !important; }
+
+/* STREAMING_CHUNK:Styling Landing Page Hero Section */
+.hero-section {
+position: relative;
+padding: 120px 0 80px 0;
+min-height: 80vh;
+display: flex;
+align-items: center;
+background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+overflow: hidden;
+}
+
+.hero-shape {
+position: absolute;
+top: -10%;
+right: -5%;
+width: 500px;
+height: 500px;
+background: var(--light-green);
+border-radius: 50%;
+filter: blur(100px);
+opacity: 0.2;
+z-index: 0;
+}
+
+.hero-content {
+position: relative;
+z-index: 1;
+}
+
+/* STREAMING_CHUNK:Styling Forms and Inputs */
+.form-control-glass {
+background: rgba(255, 255, 255, 0.7);
+border: 1px solid rgba(0, 0, 0, 0.1);
+border-radius: 12px;
+padding: 12px 20px;
+transition: all 0.3s;
+}
+
+.form-control-glass:focus {
+background: #fff;
+border-color: var(--primary-green);
+box-shadow: 0 0 0 0.25rem rgba(46, 125, 50, 0.25);
+}
+
+/* STREAMING_CHUNK:Defining Animations */
+.animate-fade-in {
+animation: fadeIn 1s ease-out forwards;
+}
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+/* ... existing code ... */
+
+/* STREAMING_CHUNK:Styling Sidebar for Dashboard */
+.sidebar {
+min-height: 100vh;
+background: #2E7D32;
+color: white;
+transition: all 0.3s;
+}
+.sidebar a {
+color: rgba(255,255,255,0.8);
+text-decoration: none;
+padding: 12px 20px;
+display: block;
+border-radius: 8px;
+margin-bottom: 5px;
+}
+.sidebar a:hover, .sidebar a.active {
+background: rgba(255,255,255,0.15);
+color: white;
+}
+.glass-card {
+background: rgba(255, 255, 255, 0.9);
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+border-radius: 20px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* STREAMING_CHUNK:Tema Agri-Health (Krem & Hijau Tua) */
+body.theme-agri {
+    background-color: #F6F4EB; /* Warna krem lembut */
+    color: #214332; /* Hijau tua */
+}
+.theme-agri .navbar, .theme-agri footer {
+    background-color: #F6F4EB !important;
+    border: none;
+    box-shadow: none;
+}
+.text-dark-green {
+    color: #214332 !important;
+}
+.bg-dark-green {
+    background-color: #214332 !important;
+}
+.card-agri {
+    background: #FFFFFF;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    overflow: hidden;
+}
+.card-agri:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+.search-agri {
+    border-radius: 12px;
+    padding: 15px 20px;
+    border: 1px solid rgba(33, 67, 50, 0.2);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+/* STREAMING_CHUNK:Styling Detail Penyakit Tabs */
+.nav-pills-agri .nav-link {
+    background-color: #FFFFFF;
+    color: #214332;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: left;
+    margin-bottom: 10px;
+    font-weight: 600;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+.nav-pills-agri .nav-link small {
+    display: block;
+    font-weight: normal;
+    color: #6c757d;
+    margin-top: 4px;
+}
+.nav-pills-agri .nav-link.active {
+    background-color: #214332;
+    color: #FFFFFF;
+}
+.nav-pills-agri .nav-link.active small {
+    color: rgba(255,255,255,0.8);
+}
+.box-gejala {
+    background-color: #FDF3EB; /* Orange pastel */
+    border: 1px solid #F9E0C8;
+    border-radius: 12px;
+}
+.box-pengobatan, .box-pencegahan {
+    background-color: #F1F6F2; /* Hijau pastel */
+    border: 1px solid #E0EBE3;
+    border-radius: 12px;
+}
+.btn-konsultan {
+    background-color: #E2725B; /* Merah bata */
+    color: white;
+    border-radius: 25px;
+    padding: 10px 24px;
+    font-weight: 600;
+    border: none;
+}
+.btn-konsultan:hover {
+    background-color: #c95d48;
+    color: white;
+}
